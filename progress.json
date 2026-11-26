@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:59:37.774Z",
+  "generated_at": "2026-12-22T16:59:40.517Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -135,6 +135,30 @@
       "last_pushed_at": "2026-11-25T21:28:16.566Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:invent-the-score": {
+      "kind": "intuition",
+      "id": "invent-the-score",
+      "title": "Invent the score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/invent-the-score",
+      "path": "intuition/invent-the-score-invent-the-score",
+      "first_solved_at": "2026-11-26T21:17:39.309Z",
+      "last_pushed_at": "2026-11-26T21:17:39.309Z",
+      "language": "python",
+      "lines": 8
+    },
+    "math:1": {
+      "kind": "math",
+      "id": "1",
+      "title": "Derivatives and Gradients",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/1",
+      "path": "math/0001-derivatives-and-gradients",
+      "first_solved_at": "2026-11-26T21:23:20.789Z",
+      "last_pushed_at": "2026-11-26T21:23:20.789Z"
     }
   }
 }
