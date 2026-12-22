@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:59:58.899Z",
+  "generated_at": "2026-12-22T17:00:01.396Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -158,7 +158,7 @@
       "url": "https://www.deep-ml.com/math-problems/1",
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-11-26T21:23:20.789Z",
-      "last_pushed_at": "2026-11-26T21:23:20.789Z"
+      "last_pushed_at": "2026-12-22T17:00:01.393Z"
     },
     "problem:9": {
       "kind": "problem",
@@ -182,7 +182,7 @@
       "url": "https://www.deep-ml.com/math-problems/5",
       "path": "math/0005-gradient-descent-updates",
       "first_solved_at": "2026-12-02T22:31:11.844Z",
-      "last_pushed_at": "2026-12-02T22:31:11.844Z"
+      "last_pushed_at": "2026-12-22T17:00:01.393Z"
     },
     "problem:116": {
       "kind": "problem",
@@ -245,7 +245,7 @@
       "url": "https://www.deep-ml.com/math-problems/18",
       "path": "math/0018-descriptive-statistics",
       "first_solved_at": "2026-12-22T00:17:44.752Z",
-      "last_pushed_at": "2026-12-22T00:17:44.752Z"
+      "last_pushed_at": "2026-12-22T17:00:01.393Z"
     }
   }
 }
